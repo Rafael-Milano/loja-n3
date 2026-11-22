@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: redis
-  namespace: n3-seunome
+  namespace: n3-rafael
   labels:
     app: redis
 spec:
@@ -32,7 +32,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: redis
-  namespace: n3-seunome
+  namespace: n3-rafael
 spec:
   selector:
     app: redis
